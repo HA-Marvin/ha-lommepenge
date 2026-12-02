@@ -261,5 +261,24 @@
   "historyLock": "Sperre",
   "historyLockStarted": "Sperre begonnen",
   "historyLockEnded": "Sperre beendet",
-  "historyLockLifted": "Sperre aufgehoben"
+  "historyLockLifted": "Sperre aufgehoben",
+
+  "setupTitle": "Tablet einrichten",
+  "setupIntro": "Lommepenge braucht diese Berechtigungen, um das Tablet mit Home Assistant abzugleichen und es bei Bedarf zu sperren. Ein Elternteil richtet sie einmal ein.",
+  "setupRestricted": "Eingeschränkte Einstellungen",
+  "setupRestrictedHelp": "Meldet Android „Eingeschränkte Einstellung“, wenn du eine der Berechtigungen unten einschaltest: Öffne App-Info, tippe oben auf ⋮ und wähle „Eingeschränkte Einstellungen zulassen“.",
+  "setupUsageAccess": "Zugriff auf Nutzungsdaten",
+  "setupUsageAccessHelp": "Zeigt, welche App während einer Sperre geöffnet ist.",
+  "setupOverlay": "Über anderen Apps einblenden",
+  "setupOverlayHelp": "Verdeckt Apps, die während einer Sperre nicht erlaubt sind.",
+  "setupNotifications": "Benachrichtigungen",
+  "setupNotificationsHelp": "Fristen, Sperren und abgelehnte Aufgaben.",
+  "setupBattery": "Akku: Nicht eingeschränkt",
+  "setupBatteryHelp": "Hält den Hintergrunddienst am Laufen.",
+  "setupAutostart": "Autostart",
+  "setupAutostartHelp": "Manche Tablets beenden Apps, die nicht selbst starten dürfen (z. B. Samsung: „Nie schlafende Apps“). Prüfe es unter App-Info → Akku.",
+  "setupGranted": "Erlaubt",
+  "setupMissing": "Fehlt",
+  "setupOpen": "Öffnen",
+  "setupAppInfo": "App-Info"
 }

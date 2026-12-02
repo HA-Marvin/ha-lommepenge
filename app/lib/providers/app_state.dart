@@ -106,6 +106,9 @@ class AppState extends ChangeNotifier with WidgetsBindingObserver {
         (offset) => settings.setClockOffsetMs(offset.inMilliseconds);
   }
 
+  /// The bridge to Android, e.g. for the setup page's permissions.
+  NativeBridge get native => _native;
+
   // ---- Language ------------------------------------------------------------
 
   /// The app's language (English until another is chosen).

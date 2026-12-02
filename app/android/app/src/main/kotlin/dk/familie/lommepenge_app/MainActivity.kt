@@ -30,6 +30,8 @@ import kotlin.concurrent.thread
  *   come from Flutter)
  * - starting/stopping the child's tablet's background service ([LockService])
  *   and telling Flutter when that service has changed something in HA
+ * - the status of the special permissions and their system pages, for the
+ *   setup page (see [Permissions])
  */
 class MainActivity : FlutterActivity() {
     private var channel: MethodChannel? = null
@@ -81,6 +83,11 @@ class MainActivity : FlutterActivity() {
                         } catch (e: Exception) {
                             result.error("childService", e.message, null)
                         }
+                    }
+                    "permissions" -> result.success(Permissions.status(this@MainActivity))
+                    "openPermission" -> {
+                        Permissions.open(this@MainActivity, call.argument<String>("kind") ?: "appInfo")
+                        result.success(null)
                     }
                     "notify" -> {
                         notifyUpdate(

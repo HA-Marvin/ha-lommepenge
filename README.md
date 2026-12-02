@@ -83,6 +83,16 @@ enforced by HA. If the device is deleted in HA, it loses access
 immediately. *Reconfigure* on a device gives a new code (e.g. after a
 reinstall).
 
+**Child's tablet setup:** the gear icon in the tablet's app bar opens
+*Tablet setup*, which shows the permissions the app still needs and opens
+the right system page for each: *Usage access*, *Display over other apps*,
+notifications and battery *Unrestricted*. On Android 13+ the first two may be
+greyed out as a "restricted setting" because the app is not from an app
+store – allow it under *App info → ⋮ → Allow restricted settings*. Also check
+the maker's autostart setting (e.g. Samsung's "Never sleeping apps").
+Usage access and the overlay are prepared for locking the tablet itself
+(coming in a later version).
+
 ## What you get
 
 **Per child** (one HA device per child, following the names in the app).

@@ -880,4 +880,63 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get historyLockLifted => 'Lås ophævet';
+
+  @override
+  String get setupTitle => 'Opsætning af tablet';
+
+  @override
+  String get setupIntro =>
+      'Lommepenge skal bruge disse tilladelser for at holde tabletten i takt med Home Assistant og spærre den, når det er nødvendigt. En forælder sætter dem op én gang.';
+
+  @override
+  String get setupRestricted => 'Begrænsede indstillinger';
+
+  @override
+  String get setupRestrictedHelp =>
+      'Siger Android \"Begrænset indstilling\", når du slår en af tilladelserne nedenfor til: Åbn Appinfo, tryk på ⋮ øverst og vælg \"Tillad begrænsede indstillinger\".';
+
+  @override
+  String get setupUsageAccess => 'Adgang til brugsdata';
+
+  @override
+  String get setupUsageAccessHelp =>
+      'Viser hvilken app der er åben, mens en lås kører.';
+
+  @override
+  String get setupOverlay => 'Vis oven på andre apps';
+
+  @override
+  String get setupOverlayHelp =>
+      'Dækker apps, der ikke er tilladt under en lås.';
+
+  @override
+  String get setupNotifications => 'Notifikationer';
+
+  @override
+  String get setupNotificationsHelp => 'Frister, låse og afviste opgaver.';
+
+  @override
+  String get setupBattery => 'Batteri: Ubegrænset';
+
+  @override
+  String get setupBatteryHelp => 'Holder baggrundstjenesten kørende.';
+
+  @override
+  String get setupAutostart => 'Autostart';
+
+  @override
+  String get setupAutostartHelp =>
+      'Nogle tablets stopper apps, der ikke må starte af sig selv (fx Samsung: \"Apps, der aldrig sover\"). Tjek det under Appinfo → Batteri.';
+
+  @override
+  String get setupGranted => 'Tilladt';
+
+  @override
+  String get setupMissing => 'Mangler';
+
+  @override
+  String get setupOpen => 'Åbn';
+
+  @override
+  String get setupAppInfo => 'Appinfo';
 }

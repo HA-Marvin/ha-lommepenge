@@ -87,6 +87,15 @@ class NativeBridge {
   }) =>
       _call<void>('childService', {'enabled': enabled, 'texts': texts});
 
+  /// The status of the special permissions (see `Permissions.kt`). In tests
+  /// and on other platforms every permission counts as missing.
+  Future<PermissionStatus> permissions() async =>
+      PermissionStatus.fromMap(await _call<Map>('permissions'));
+
+  /// Opens Android's page for one permission.
+  Future<void> openPermission(PermissionKind kind) =>
+      _call<void>('openPermission', {'kind': kind.name});
+
   Future<T?> _call<T>(String method, [Object? arguments]) async {
     try {
       return await _channel.invokeMethod<T>(method, arguments);
@@ -94,4 +103,53 @@ class NativeBridge {
       return null; // e.g. Windows build or tests
     }
   }
+}
+
+/// The system pages the setup page can open. `appInfo` is the app's own
+/// info page ("Allow restricted settings" in its menu, the maker's
+/// autostart setting).
+enum PermissionKind { usageAccess, overlay, notifications, batteryUnrestricted, appInfo }
+
+/// Which special permissions Android has granted the app.
+class PermissionStatus {
+  final bool usageAccess;
+  final bool overlay;
+  final bool notifications;
+  final bool batteryUnrestricted;
+
+  /// Android's API level (0 when unknown). "Restricted settings" exist
+  /// from 33 (Android 13).
+  final int sdk;
+  final String manufacturer;
+
+  const PermissionStatus({
+    this.usageAccess = false,
+    this.overlay = false,
+    this.notifications = false,
+    this.batteryUnrestricted = false,
+    this.sdk = 0,
+    this.manufacturer = '',
+  });
+
+  factory PermissionStatus.fromMap(Map? map) => PermissionStatus(
+        usageAccess: map?['usageAccess'] == true,
+        overlay: map?['overlay'] == true,
+        notifications: map?['notifications'] == true,
+        batteryUnrestricted: map?['batteryUnrestricted'] == true,
+        sdk: (map?['sdk'] as num?)?.toInt() ?? 0,
+        manufacturer: (map?['manufacturer'] as String?) ?? '',
+      );
+
+  bool granted(PermissionKind kind) => switch (kind) {
+        PermissionKind.usageAccess => usageAccess,
+        PermissionKind.overlay => overlay,
+        PermissionKind.notifications => notifications,
+        PermissionKind.batteryUnrestricted => batteryUnrestricted,
+        PermissionKind.appInfo => true,
+      };
+
+  /// Whether everything a child's tablet needs that Android can report is
+  /// granted.
+  bool get childTabletReady =>
+      usageAccess && overlay && notifications && batteryUnrestricted;
 }

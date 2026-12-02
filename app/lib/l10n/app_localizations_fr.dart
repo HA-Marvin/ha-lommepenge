@@ -890,4 +890,64 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get historyLockLifted => 'Verrouillage levé';
+
+  @override
+  String get setupTitle => 'Configuration de la tablette';
+
+  @override
+  String get setupIntro =>
+      'Lommepenge a besoin de ces autorisations pour rester synchronisée avec Home Assistant et verrouiller la tablette si nécessaire. Un parent les configure une fois.';
+
+  @override
+  String get setupRestricted => 'Paramètres restreints';
+
+  @override
+  String get setupRestrictedHelp =>
+      'Si Android affiche « Paramètre restreint » quand vous activez une des autorisations ci-dessous : ouvrez Infos sur l\'appli, touchez ⋮ en haut et choisissez « Autoriser les paramètres restreints ».';
+
+  @override
+  String get setupUsageAccess => 'Accès aux données d\'utilisation';
+
+  @override
+  String get setupUsageAccessHelp =>
+      'Indique quelle appli est ouverte pendant un verrouillage.';
+
+  @override
+  String get setupOverlay => 'Superposer à d\'autres applis';
+
+  @override
+  String get setupOverlayHelp =>
+      'Couvre les applis non autorisées pendant un verrouillage.';
+
+  @override
+  String get setupNotifications => 'Notifications';
+
+  @override
+  String get setupNotificationsHelp =>
+      'Échéances, verrouillages et tâches refusées.';
+
+  @override
+  String get setupBattery => 'Batterie : Non restreinte';
+
+  @override
+  String get setupBatteryHelp => 'Garde le service en arrière-plan actif.';
+
+  @override
+  String get setupAutostart => 'Démarrage automatique';
+
+  @override
+  String get setupAutostartHelp =>
+      'Certaines tablettes arrêtent les applis qui ne peuvent pas démarrer seules (p. ex. Samsung : « Applis jamais en veille »). Vérifiez-le sous Infos sur l\'appli → Batterie.';
+
+  @override
+  String get setupGranted => 'Autorisé';
+
+  @override
+  String get setupMissing => 'Manquant';
+
+  @override
+  String get setupOpen => 'Ouvrir';
+
+  @override
+  String get setupAppInfo => 'Infos sur l\'appli';
 }

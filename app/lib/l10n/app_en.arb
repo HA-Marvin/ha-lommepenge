@@ -282,5 +282,24 @@
   "historyLock": "Lock",
   "historyLockStarted": "Lock started",
   "historyLockEnded": "Lock ended",
-  "historyLockLifted": "Lock lifted"
+  "historyLockLifted": "Lock lifted",
+
+  "setupTitle": "Tablet setup",
+  "setupIntro": "Lommepenge needs these permissions to keep the tablet in sync with Home Assistant and to lock it when needed. A parent sets them up once.",
+  "setupRestricted": "Restricted settings",
+  "setupRestrictedHelp": "If Android says \"Restricted setting\" when you turn on one of the permissions below: open App info, tap ⋮ at the top and choose \"Allow restricted settings\".",
+  "setupUsageAccess": "Usage access",
+  "setupUsageAccessHelp": "Shows which app is open while a lock runs.",
+  "setupOverlay": "Display over other apps",
+  "setupOverlayHelp": "Covers apps that are not allowed during a lock.",
+  "setupNotifications": "Notifications",
+  "setupNotificationsHelp": "Deadlines, locks and rejected tasks.",
+  "setupBattery": "Battery: Unrestricted",
+  "setupBatteryHelp": "Keeps the background service running.",
+  "setupAutostart": "Autostart",
+  "setupAutostartHelp": "Some tablets stop apps that are not allowed to start by themselves (e.g. Samsung: \"Never sleeping apps\"). Check it under App info → Battery.",
+  "setupGranted": "Allowed",
+  "setupMissing": "Missing",
+  "setupOpen": "Open",
+  "setupAppInfo": "App info"
 }

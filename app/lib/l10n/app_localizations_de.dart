@@ -886,4 +886,64 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get historyLockLifted => 'Sperre aufgehoben';
+
+  @override
+  String get setupTitle => 'Tablet einrichten';
+
+  @override
+  String get setupIntro =>
+      'Lommepenge braucht diese Berechtigungen, um das Tablet mit Home Assistant abzugleichen und es bei Bedarf zu sperren. Ein Elternteil richtet sie einmal ein.';
+
+  @override
+  String get setupRestricted => 'Eingeschränkte Einstellungen';
+
+  @override
+  String get setupRestrictedHelp =>
+      'Meldet Android „Eingeschränkte Einstellung“, wenn du eine der Berechtigungen unten einschaltest: Öffne App-Info, tippe oben auf ⋮ und wähle „Eingeschränkte Einstellungen zulassen“.';
+
+  @override
+  String get setupUsageAccess => 'Zugriff auf Nutzungsdaten';
+
+  @override
+  String get setupUsageAccessHelp =>
+      'Zeigt, welche App während einer Sperre geöffnet ist.';
+
+  @override
+  String get setupOverlay => 'Über anderen Apps einblenden';
+
+  @override
+  String get setupOverlayHelp =>
+      'Verdeckt Apps, die während einer Sperre nicht erlaubt sind.';
+
+  @override
+  String get setupNotifications => 'Benachrichtigungen';
+
+  @override
+  String get setupNotificationsHelp =>
+      'Fristen, Sperren und abgelehnte Aufgaben.';
+
+  @override
+  String get setupBattery => 'Akku: Nicht eingeschränkt';
+
+  @override
+  String get setupBatteryHelp => 'Hält den Hintergrunddienst am Laufen.';
+
+  @override
+  String get setupAutostart => 'Autostart';
+
+  @override
+  String get setupAutostartHelp =>
+      'Manche Tablets beenden Apps, die nicht selbst starten dürfen (z. B. Samsung: „Nie schlafende Apps“). Prüfe es unter App-Info → Akku.';
+
+  @override
+  String get setupGranted => 'Erlaubt';
+
+  @override
+  String get setupMissing => 'Fehlt';
+
+  @override
+  String get setupOpen => 'Öffnen';
+
+  @override
+  String get setupAppInfo => 'App-Info';
 }

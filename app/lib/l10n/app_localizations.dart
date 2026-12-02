@@ -1573,6 +1573,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Lock lifted'**
   String get historyLockLifted;
+
+  /// No description provided for @setupTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tablet setup'**
+  String get setupTitle;
+
+  /// No description provided for @setupIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Lommepenge needs these permissions to keep the tablet in sync with Home Assistant and to lock it when needed. A parent sets them up once.'**
+  String get setupIntro;
+
+  /// No description provided for @setupRestricted.
+  ///
+  /// In en, this message translates to:
+  /// **'Restricted settings'**
+  String get setupRestricted;
+
+  /// No description provided for @setupRestrictedHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'If Android says \"Restricted setting\" when you turn on one of the permissions below: open App info, tap ⋮ at the top and choose \"Allow restricted settings\".'**
+  String get setupRestrictedHelp;
+
+  /// No description provided for @setupUsageAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage access'**
+  String get setupUsageAccess;
+
+  /// No description provided for @setupUsageAccessHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Shows which app is open while a lock runs.'**
+  String get setupUsageAccessHelp;
+
+  /// No description provided for @setupOverlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Display over other apps'**
+  String get setupOverlay;
+
+  /// No description provided for @setupOverlayHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Covers apps that are not allowed during a lock.'**
+  String get setupOverlayHelp;
+
+  /// No description provided for @setupNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get setupNotifications;
+
+  /// No description provided for @setupNotificationsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadlines, locks and rejected tasks.'**
+  String get setupNotificationsHelp;
+
+  /// No description provided for @setupBattery.
+  ///
+  /// In en, this message translates to:
+  /// **'Battery: Unrestricted'**
+  String get setupBattery;
+
+  /// No description provided for @setupBatteryHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Keeps the background service running.'**
+  String get setupBatteryHelp;
+
+  /// No description provided for @setupAutostart.
+  ///
+  /// In en, this message translates to:
+  /// **'Autostart'**
+  String get setupAutostart;
+
+  /// No description provided for @setupAutostartHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Some tablets stop apps that are not allowed to start by themselves (e.g. Samsung: \"Never sleeping apps\"). Check it under App info → Battery.'**
+  String get setupAutostartHelp;
+
+  /// No description provided for @setupGranted.
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed'**
+  String get setupGranted;
+
+  /// No description provided for @setupMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Missing'**
+  String get setupMissing;
+
+  /// No description provided for @setupOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get setupOpen;
+
+  /// No description provided for @setupAppInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'App info'**
+  String get setupAppInfo;
 }
 
 class _AppLocalizationsDelegate

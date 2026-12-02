@@ -882,4 +882,63 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get historyLockLifted => 'Lock lifted';
+
+  @override
+  String get setupTitle => 'Tablet setup';
+
+  @override
+  String get setupIntro =>
+      'Lommepenge needs these permissions to keep the tablet in sync with Home Assistant and to lock it when needed. A parent sets them up once.';
+
+  @override
+  String get setupRestricted => 'Restricted settings';
+
+  @override
+  String get setupRestrictedHelp =>
+      'If Android says \"Restricted setting\" when you turn on one of the permissions below: open App info, tap ⋮ at the top and choose \"Allow restricted settings\".';
+
+  @override
+  String get setupUsageAccess => 'Usage access';
+
+  @override
+  String get setupUsageAccessHelp =>
+      'Shows which app is open while a lock runs.';
+
+  @override
+  String get setupOverlay => 'Display over other apps';
+
+  @override
+  String get setupOverlayHelp =>
+      'Covers apps that are not allowed during a lock.';
+
+  @override
+  String get setupNotifications => 'Notifications';
+
+  @override
+  String get setupNotificationsHelp => 'Deadlines, locks and rejected tasks.';
+
+  @override
+  String get setupBattery => 'Battery: Unrestricted';
+
+  @override
+  String get setupBatteryHelp => 'Keeps the background service running.';
+
+  @override
+  String get setupAutostart => 'Autostart';
+
+  @override
+  String get setupAutostartHelp =>
+      'Some tablets stop apps that are not allowed to start by themselves (e.g. Samsung: \"Never sleeping apps\"). Check it under App info → Battery.';
+
+  @override
+  String get setupGranted => 'Allowed';
+
+  @override
+  String get setupMissing => 'Missing';
+
+  @override
+  String get setupOpen => 'Open';
+
+  @override
+  String get setupAppInfo => 'App info';
 }

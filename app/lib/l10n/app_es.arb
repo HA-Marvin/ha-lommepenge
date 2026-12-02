@@ -261,5 +261,24 @@
   "historyLock": "Bloqueo",
   "historyLockStarted": "Bloqueo iniciado",
   "historyLockEnded": "Bloqueo terminado",
-  "historyLockLifted": "Bloqueo quitado"
+  "historyLockLifted": "Bloqueo quitado",
+
+  "setupTitle": "Configurar la tableta",
+  "setupIntro": "Lommepenge necesita estos permisos para mantener la tableta sincronizada con Home Assistant y bloquearla cuando sea necesario. Un padre o una madre los configura una vez.",
+  "setupRestricted": "Ajustes restringidos",
+  "setupRestrictedHelp": "Si Android dice «Ajuste restringido» al activar uno de los permisos de abajo: abre Información de la app, toca ⋮ arriba y elige «Permitir ajustes restringidos».",
+  "setupUsageAccess": "Acceso a datos de uso",
+  "setupUsageAccessHelp": "Muestra qué app está abierta mientras hay un bloqueo.",
+  "setupOverlay": "Mostrar sobre otras apps",
+  "setupOverlayHelp": "Cubre las apps no permitidas durante un bloqueo.",
+  "setupNotifications": "Notificaciones",
+  "setupNotificationsHelp": "Plazos, bloqueos y tareas rechazadas.",
+  "setupBattery": "Batería: Sin restricciones",
+  "setupBatteryHelp": "Mantiene el servicio en segundo plano en marcha.",
+  "setupAutostart": "Inicio automático",
+  "setupAutostartHelp": "Algunas tabletas detienen las apps que no pueden iniciarse solas (p. ej. Samsung: «Apps que nunca se suspenden»). Revísalo en Información de la app → Batería.",
+  "setupGranted": "Permitido",
+  "setupMissing": "Falta",
+  "setupOpen": "Abrir",
+  "setupAppInfo": "Información de la app"
 }

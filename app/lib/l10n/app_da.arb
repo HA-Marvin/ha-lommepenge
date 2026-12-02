@@ -261,5 +261,24 @@
   "historyLock": "Lås",
   "historyLockStarted": "Lås startet",
   "historyLockEnded": "Lås udløbet",
-  "historyLockLifted": "Lås ophævet"
+  "historyLockLifted": "Lås ophævet",
+
+  "setupTitle": "Opsætning af tablet",
+  "setupIntro": "Lommepenge skal bruge disse tilladelser for at holde tabletten i takt med Home Assistant og spærre den, når det er nødvendigt. En forælder sætter dem op én gang.",
+  "setupRestricted": "Begrænsede indstillinger",
+  "setupRestrictedHelp": "Siger Android \"Begrænset indstilling\", når du slår en af tilladelserne nedenfor til: Åbn Appinfo, tryk på ⋮ øverst og vælg \"Tillad begrænsede indstillinger\".",
+  "setupUsageAccess": "Adgang til brugsdata",
+  "setupUsageAccessHelp": "Viser hvilken app der er åben, mens en lås kører.",
+  "setupOverlay": "Vis oven på andre apps",
+  "setupOverlayHelp": "Dækker apps, der ikke er tilladt under en lås.",
+  "setupNotifications": "Notifikationer",
+  "setupNotificationsHelp": "Frister, låse og afviste opgaver.",
+  "setupBattery": "Batteri: Ubegrænset",
+  "setupBatteryHelp": "Holder baggrundstjenesten kørende.",
+  "setupAutostart": "Autostart",
+  "setupAutostartHelp": "Nogle tablets stopper apps, der ikke må starte af sig selv (fx Samsung: \"Apps, der aldrig sover\"). Tjek det under Appinfo → Batteri.",
+  "setupGranted": "Tilladt",
+  "setupMissing": "Mangler",
+  "setupOpen": "Åbn",
+  "setupAppInfo": "Appinfo"
 }

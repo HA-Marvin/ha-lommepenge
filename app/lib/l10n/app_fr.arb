@@ -261,5 +261,24 @@
   "historyLock": "Verrouillage",
   "historyLockStarted": "Verrouillage commencé",
   "historyLockEnded": "Verrouillage terminé",
-  "historyLockLifted": "Verrouillage levé"
+  "historyLockLifted": "Verrouillage levé",
+
+  "setupTitle": "Configuration de la tablette",
+  "setupIntro": "Lommepenge a besoin de ces autorisations pour rester synchronisée avec Home Assistant et verrouiller la tablette si nécessaire. Un parent les configure une fois.",
+  "setupRestricted": "Paramètres restreints",
+  "setupRestrictedHelp": "Si Android affiche « Paramètre restreint » quand vous activez une des autorisations ci-dessous : ouvrez Infos sur l'appli, touchez ⋮ en haut et choisissez « Autoriser les paramètres restreints ».",
+  "setupUsageAccess": "Accès aux données d'utilisation",
+  "setupUsageAccessHelp": "Indique quelle appli est ouverte pendant un verrouillage.",
+  "setupOverlay": "Superposer à d'autres applis",
+  "setupOverlayHelp": "Couvre les applis non autorisées pendant un verrouillage.",
+  "setupNotifications": "Notifications",
+  "setupNotificationsHelp": "Échéances, verrouillages et tâches refusées.",
+  "setupBattery": "Batterie : Non restreinte",
+  "setupBatteryHelp": "Garde le service en arrière-plan actif.",
+  "setupAutostart": "Démarrage automatique",
+  "setupAutostartHelp": "Certaines tablettes arrêtent les applis qui ne peuvent pas démarrer seules (p. ex. Samsung : « Applis jamais en veille »). Vérifiez-le sous Infos sur l'appli → Batterie.",
+  "setupGranted": "Autorisé",
+  "setupMissing": "Manquant",
+  "setupOpen": "Ouvrir",
+  "setupAppInfo": "Infos sur l'appli"
 }

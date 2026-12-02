@@ -884,4 +884,64 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get historyLockLifted => 'Bloqueo quitado';
+
+  @override
+  String get setupTitle => 'Configurar la tableta';
+
+  @override
+  String get setupIntro =>
+      'Lommepenge necesita estos permisos para mantener la tableta sincronizada con Home Assistant y bloquearla cuando sea necesario. Un padre o una madre los configura una vez.';
+
+  @override
+  String get setupRestricted => 'Ajustes restringidos';
+
+  @override
+  String get setupRestrictedHelp =>
+      'Si Android dice «Ajuste restringido» al activar uno de los permisos de abajo: abre Información de la app, toca ⋮ arriba y elige «Permitir ajustes restringidos».';
+
+  @override
+  String get setupUsageAccess => 'Acceso a datos de uso';
+
+  @override
+  String get setupUsageAccessHelp =>
+      'Muestra qué app está abierta mientras hay un bloqueo.';
+
+  @override
+  String get setupOverlay => 'Mostrar sobre otras apps';
+
+  @override
+  String get setupOverlayHelp =>
+      'Cubre las apps no permitidas durante un bloqueo.';
+
+  @override
+  String get setupNotifications => 'Notificaciones';
+
+  @override
+  String get setupNotificationsHelp => 'Plazos, bloqueos y tareas rechazadas.';
+
+  @override
+  String get setupBattery => 'Batería: Sin restricciones';
+
+  @override
+  String get setupBatteryHelp =>
+      'Mantiene el servicio en segundo plano en marcha.';
+
+  @override
+  String get setupAutostart => 'Inicio automático';
+
+  @override
+  String get setupAutostartHelp =>
+      'Algunas tabletas detienen las apps que no pueden iniciarse solas (p. ej. Samsung: «Apps que nunca se suspenden»). Revísalo en Información de la app → Batería.';
+
+  @override
+  String get setupGranted => 'Permitido';
+
+  @override
+  String get setupMissing => 'Falta';
+
+  @override
+  String get setupOpen => 'Abrir';
+
+  @override
+  String get setupAppInfo => 'Información de la app';
 }

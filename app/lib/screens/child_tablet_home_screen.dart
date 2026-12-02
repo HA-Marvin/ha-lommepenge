@@ -11,13 +11,14 @@ import '../widgets/update_banner.dart';
 import 'history_screen.dart';
 import 'language_screen.dart';
 import 'notifications_screen.dart';
+import 'setup_screen.dart';
 
 /// The child's tablet: only that child's balance and tasks, as Home
 /// Assistant sends them. There is no lock/parent button - the parent part
 /// does not exist on this device, and Home Assistant refuses anything other
 /// than "mark as done" for the child itself anyway. The child's
-/// notifications, own history and the language can be opened from the app
-/// bar. A lock is shown above the tasks (a big countdown while it runs, see
+/// notifications, own history, the tablet's setup (permissions, see
+/// [SetupScreen]) and the language can be opened from the app bar. A lock is shown above the tasks (a big countdown while it runs, see
 /// [LockView]). (HA's state is fetched every 30 seconds and when the app
 /// comes to the foreground - see `AppState`.)
 class ChildTabletHomeScreen extends StatefulWidget {
@@ -63,6 +64,15 @@ class _ChildTabletHomeScreenState extends State<ChildTabletHomeScreen> {
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute(
                 builder: (_) => HistoryScreen(childId: appState.boundChildId),
+              ),
+            ),
+          ),
+          IconButton(
+            icon: const Icon(Icons.settings_suggest_outlined),
+            tooltip: l10n.setupTitle,
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(
+                builder: (_) => SetupScreen(native: appState.native),
               ),
             ),
           ),
